@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.4-uji — 2026-12-28
+- APK: status bar ungu solid tidak menimpa header (edge-to-edge dimatikan); login Drive di aplikasi dialihkan ke DailySaku Web di browser sistem (Google menolak OAuth WebView), tanpa error invalid_request.
+
 ## 1.0.3-uji — 2026-12-28
 - Validasi snapshot uang saku, normalisasi ID, safe-area lanskap/landing, banner URL, kontras gradien, formatter digit panjang, recurring masa depan/anchor mingguan, tautan Cookie/Kontak, legal konsisten.
 
