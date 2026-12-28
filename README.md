@@ -1,6 +1,6 @@
 <p align="center"><img src=".github/assets/banner.png" alt="DailySaku" width="100%"></p>
 
-<p align="center"><a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-7c3aed" alt="GitHub Pages"></a> <a href="#"><img src="https://img.shields.io/badge/PWA-installable-4c1d95" alt="PWA"></a> <a href="#lisensi"><img src="https://img.shields.io/badge/license-TBD-lightgrey" alt="License"></a></p>
+<p align="center"><a href="https://dailysaku.github.io/DailySaku/"><img src="https://img.shields.io/badge/live-GitHub%20Pages-7c3aed" alt="GitHub Pages"></a> <a href="#"><img src="https://img.shields.io/badge/PWA-installable-4c1d95" alt="PWA"></a> <a href="#lisensi"><img src="https://img.shields.io/badge/license-MIT-7c3aed" alt="License"></a></p>
 
 # DailySaku — Landing Page
 
@@ -45,6 +45,6 @@ Baca [CONTRIBUTING.md](CONTRIBUTING.md). Laporkan bug lewat Issues, jangan serta
 
 ## Lisensi
 
-Lisensi belum dipilih pemilik (placeholder). Seluruh hak dilindungi sampai lisensi resmi ditambahkan.
+Proyek ini berlisensi [MIT](LICENSE). Nama dan logo DailySaku adalah milik DailySaku Team.
 
 <p align="center">© 2026 DailySaku Team</p>

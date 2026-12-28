@@ -1,5 +1,5 @@
 # Changelog
 
 ## [1.0.0] - 2026-12-28
-- Rilis pertama DailySaku: web + PWA, landing + legal, APK Android uji.
-- Backup Google Drive opsional, logo koin saku.
+- Landing page DailySaku rilis pertama dengan halaman Privacy Policy, Terms of Service, Cookie Policy, dan Contact.
+- Lisensi MIT, SECURITY.md, template issue/PR, dan CI ditambahkan.
