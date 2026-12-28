@@ -8,9 +8,9 @@ Landing page resmi dan halaman legal DailySaku. **Live:** https://dailysaku.gith
 
 ## Unduh aplikasi Android
 
-[![Unduh APK DailySaku (build uji)](https://img.shields.io/badge/Unduh%20APK-Android%20(build%20uji)-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.2-uji/DailySaku-v1.0.2-uji.apk)
+[![Unduh APK DailySaku (build uji)](https://img.shields.io/badge/Unduh%20APK-Android%20(build%20uji)-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.3-uji/DailySaku-v1.0.3-uji.apk)
 
-**[⬇ Unduh APK langsung (build uji v1.0.2-uji)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.2-uji/DailySaku-v1.0.2-uji.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.2-uji)
+**[⬇ Unduh APK langsung (build uji v1.0.3-uji)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.3-uji/DailySaku-v1.0.3-uji.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.3-uji)
 
 > APK ini build uji (debug) di luar Play Store, belum rilis produksi. Android 8+, izinkan instal dari sumber ini bila diminta; unduh hanya dari rilis GitHub resmi DailySaku dan anggap belum stabil. Login Google native belum ada di APK, jadi backup JSON berkala. Versi web/PWA tetap cara pakai utama.
 
