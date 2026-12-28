@@ -8,9 +8,9 @@ Landing page resmi dan halaman legal DailySaku. **Live:** https://dailysaku.gith
 
 ## Unduh aplikasi Android
 
-[![Unduh APK DailySaku v1.0.0](https://img.shields.io/badge/Unduh%20APK-Android%20v1.0.0-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.0/DailySaku-v1.0.0.apk)
+[![Unduh APK DailySaku v1.0.1](https://img.shields.io/badge/Unduh%20APK-Android%20v1.0.1-7c3aed?style=for-the-badge&logo=android&logoColor=white)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.1/DailySaku-v1.0.1.apk)
 
-**[⬇ Unduh APK langsung (rilis resmi v1.0.0)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.0/DailySaku-v1.0.0.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.0)
+**[⬇ Unduh APK langsung (rilis resmi v1.0.1)](https://github.com/DailySaku/DailySaku-app/releases/download/v1.0.1/DailySaku-v1.0.1.apk)** · [Lihat halaman rilis](https://github.com/DailySaku/DailySaku-app/releases/tag/v1.0.1)
 
 > APK rilis resmi bertanda tangan (signed) dengan login Google native untuk backup Drive, dibagikan di luar Play Store. Android 8+, izinkan instal dari sumber ini bila diminta; unduh hanya dari rilis GitHub resmi DailySaku.
 
