@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>DailySaku — Uang saku awet sampai akhir bulan</title>
+<meta name="description" content="DailySaku membantu mengatur uang saku: jatah aman harian, budget kategori, target tabungan, split bill, dan backup manual atau Google Drive untuk akun Google siapa pun.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="DailySaku — Uang saku awet sampai akhir bulan">
+<meta property="og:description" content="DailySaku menghitung jatah aman harianmu dari uang saku dan pengeluaran tercatat. Data tersimpan di perangkatmu.">
+<meta property="og:url" content="https://dailysaku.github.io/DailySaku/">
+<meta property="og:image" content="https://dailysaku.github.io/DailySaku/icon-512.png">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="icon" href="data:image/png;base64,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">
+<style>
+:root{
+  --ungu:#6d28d9; --ungu-gelap:#5b21b6; --ungu-lembut:#f1eafd;
+  --tinta:#17141f; --redup:#5c566b; --garis:#e7e3ef; --latar:#f7f6fa; --kartu:#fff;
+  --hijau:#15803d; --merah:#dc2626; --amber:#b45309; --biru:#2563eb;
+  --ease:cubic-bezier(.23,1,.32,1); --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",-apple-system,system-ui,"Segoe UI",Roboto,sans-serif;
+  background:var(--latar);color:var(--tinta);line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:var(--ungu)}
+.bungkus{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.18;letter-spacing:-.02em;font-weight:700}
+h2{font-size:clamp(26px,4.4vw,38px);margin-bottom:12px}
+.sub{color:var(--redup);font-size:17px;max-width:640px}
+section{padding:72px 0;scroll-margin-top:76px}
+.label{display:inline-block;font-size:13px;font-weight:600;color:var(--ungu);
+  background:var(--ungu-lembut);border-radius:999px;padding:4px 12px;margin-bottom:16px}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(247,246,250,.98);border-bottom:1px solid var(--garis)}
+.nav{display:flex;align-items:center;gap:12px;padding:12px 0}
+.nav img{width:36px;height:36px;border-radius:50%;object-fit:cover;background:#fff;flex:none}
+.nav b{font-size:18px;letter-spacing:-.01em}
+.nav .tautan{margin-left:auto;display:flex;gap:22px;align-items:center}
+.nav .tautan a{color:var(--redup);text-decoration:none;font-size:15px;font-weight:500}
+.nav .tautan a:hover{color:var(--tinta)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ungu);color:#fff;
+  text-decoration:none;font-weight:600;font-size:16px;padding:13px 24px;border-radius:12px;
+  transition:transform .12s var(--ease),background .15s}
+.btn:hover{background:var(--ungu-gelap)}
+.btn:active{transform:scale(.97)}
+.btn.kecil{padding:9px 16px;font-size:15px}
+.btn.garis{background:transparent;color:var(--ungu);border:1.5px solid var(--ungu)}
+.btn.garis:hover{background:var(--ungu-lembut)}
+
+/* hero */
+.hero{padding:64px 0 80px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--ungu)}
+.hero .sub{font-size:18px;margin-bottom:28px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.hero-catatan{margin-top:16px;font-size:14px;color:var(--redup)}
+.hero-poin{display:flex;gap:20px;flex-wrap:wrap;margin-top:34px}
+.hero-poin div{font-size:14px;color:var(--redup)}
+.hero-poin b{display:block;font-size:17px;color:var(--tinta)}
+
+/* mockup HP */
+.hp-wrap{display:flex;justify-content:center;position:relative}
+.hp{width:min(320px,86vw);background:#14101f;border-radius:42px;padding:11px;
+  box-shadow:0 24px 48px rgba(23,16,48,.20)}
+.layar{background:var(--latar);border-radius:33px;overflow:hidden;padding:18px 16px 20px;min-height:560px}
+.layar .atas{display:flex;align-items:center;gap:9px;margin-bottom:14px}
+.layar .atas img{width:30px;height:30px;border-radius:50%;object-fit:cover;background:#fff;flex:none}
+.layar .atas b{font-size:15px}
+.layar .atas span{margin-left:auto;font-size:12.5px;color:var(--redup)}
+.dompet{background:linear-gradient(135deg,#2563eb,#6d28d9);color:#fff;border-radius:20px;padding:18px;margin-bottom:14px}
+.dompet small{opacity:.9;font-size:13px}
+.dompet .sisa{font-size:29px;font-weight:700;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.dompet .jatah{margin-top:10px;background:rgba(255,255,255,.16);border-radius:12px;padding:10px 12px;font-size:13.5px}
+.dompet .jatah b{font-size:16px;font-variant-numeric:tabular-nums}
+.mini{background:var(--kartu);border:1px solid var(--garis);border-radius:var(--radius);padding:14px;margin-bottom:12px}
+.mini h4{font-size:13.5px;color:var(--redup);font-weight:600;margin-bottom:10px}
+.baris-budget{margin-bottom:10px}
+.baris-budget:last-child{margin-bottom:0}
+.baris-budget .ket{display:flex;justify-content:space-between;flex-wrap:wrap;gap:2px 8px;font-size:13.5px;margin-bottom:5px}
+.baris-budget .ket span{color:var(--redup);font-variant-numeric:tabular-nums}
+.rel{height:8px;background:var(--ungu-lembut);border-radius:99px;overflow:hidden}
+.isi{height:100%;width:100%;border-radius:99px;background:var(--ungu);transform:scaleX(0);transform-origin:left;transition:transform .45s var(--ease)}
+.isi.hijau{background:var(--hijau)} .isi.amber{background:#d97706}
+.grafik{display:flex;align-items:flex-end;gap:8px;height:74px;padding-top:6px}
+.grafik i{flex:1;background:var(--ungu);border-radius:6px 6px 3px 3px;height:100%;transform:scaleY(0);transform-origin:bottom;transition:transform .45s var(--ease)}
+.grafik i.pucat{background:#c9b8f2}
+.baris-budget:nth-child(3) .isi{transition-delay:.05s}
+.baris-budget:nth-child(4) .isi{transition-delay:.1s}
+.grafik button:nth-child(2) i{transition-delay:.03s}
+.grafik button:nth-child(3) i{transition-delay:.06s}
+.grafik button:nth-child(4) i{transition-delay:.09s}
+.grafik button:nth-child(5) i{transition-delay:.12s}
+.grafik button:nth-child(6) i{transition-delay:.15s}
+.grafik-ket{display:flex;gap:8px;font-size:12px;color:var(--redup);margin-top:6px}
+.grafik-ket span{flex:1;text-align:center}
+.navbawah{display:flex;justify-content:space-around;border-top:1px solid var(--garis);padding-top:12px;margin-top:4px}
+.navbawah span{font-size:12.5px;color:var(--redup)}
+.navbawah .aktif{color:var(--ungu);font-weight:600}
+.navbawah .tambah{width:40px;height:40px;border-radius:50%;background:var(--ungu);color:#fff;
+  display:grid;place-items:center;font-size:22px;line-height:1;margin-top:-16px}
+
+/* reveal */
+.js .muncul{opacity:0;transform:translateY(18px);transition:opacity .45s var(--ease),transform .45s var(--ease)}
+.muncul.terlihat{opacity:1;transform:none}
+.d1{transition-delay:.07s}.d2{transition-delay:.14s}.d3{transition-delay:.21s}
+.d4,.d5{transition-delay:.21s}
+
+/* masalah */
+.masalah{background:#fff;border-block:1px solid var(--garis)}
+.kartu3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.kartu{background:var(--kartu);border:1px solid var(--garis);border-radius:var(--radius);padding:24px}
+.kartu .ikon{width:44px;height:44px;border-radius:12px;background:var(--ungu-lembut);
+  display:grid;place-items:center;margin-bottom:14px}
+.kartu h3{font-size:18px;margin-bottom:8px}
+.kartu p{color:var(--redup);font-size:15px}
+
+/* cara kerja */
+.langkah{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px;counter-reset:lg}
+.langkah .kartu{position:relative;padding-top:30px}
+.langkah .nomor{position:absolute;top:-14px;left:20px;width:30px;height:30px;border-radius:50%;
+  background:var(--ungu);color:#fff;font-weight:700;display:grid;place-items:center;font-size:15px}
+
+/* fitur */
+.fitur{background:#fff;border-block:1px solid var(--garis)}
+.grid-fitur{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+
+/* contoh hitungan */
+.contoh-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;margin-top:8px}
+.hitung{background:var(--kartu);border:1px solid var(--garis);border-radius:20px;padding:26px}
+.hitung .row{display:flex;justify-content:space-between;padding:11px 0;border-bottom:1px dashed var(--garis);font-size:15px}
+.hitung .row span{color:var(--redup)}
+.hitung .row b{font-variant-numeric:tabular-nums}
+.hitung .hasil{border-bottom:0;padding-top:16px}
+.hitung .hasil b{font-size:24px;color:var(--ungu)}
+.catatan-kecil{font-size:13px;color:var(--redup);margin-top:12px}
+
+/* keamanan */
+.aman-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.cek{list-style:none;margin-top:22px;display:grid;gap:14px}
+.cek li{display:flex;gap:12px;font-size:16px}
+.cek .pin{flex:none;width:24px;height:24px;border-radius:50%;background:var(--hijau);color:#fff;
+  display:grid;place-items:center;margin-top:2px}
+.panel-aman{background:var(--ungu);color:#fff;border-radius:20px;padding:32px;box-shadow:0 10px 24px rgba(23,16,48,.14)}
+.panel-aman h3{font-size:22px;margin-bottom:10px}
+.panel-aman p{opacity:.92;font-size:15.5px;margin-bottom:20px}
+.panel-aman .btn{background:#fff;color:var(--ungu);font-weight:700}
+.panel-aman .btn:hover{background:var(--ungu-lembut);color:var(--ungu-gelap)}
+.panel-aman .catatan-drive{margin-top:18px;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  border-radius:12px;padding:13px 15px;font-size:14px;line-height:1.55;opacity:1}
+.panel-aman .catatan-drive b{display:block;margin-bottom:2px}
+
+/* presentasi */
+.presentasi{background:#fff;border-block:1px solid var(--garis);text-align:center}
+.presentasi .sub{margin:0 auto}
+.tim{max-width:920px;margin:36px auto 0;text-align:left}
+.tim-label{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--redup);margin-bottom:14px;text-align:center}
+.anggota-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.anggota{display:flex;align-items:center;gap:16px;background:var(--latar);border:1px solid var(--garis);
+  border-radius:var(--radius);padding:20px 22px;transition:transform .18s var(--ease),box-shadow .18s var(--ease),border-color .18s}
+.anggota:hover{transform:translateY(-3px);border-color:#c9b8f2;box-shadow:0 10px 22px rgba(23,16,48,.09)}
+.anggota .avatar{flex:none;width:56px;height:56px;border-radius:50%;object-fit:cover;background:var(--ungu-lembut);color:var(--ungu);
+  display:grid;place-items:center;font-size:18px;font-weight:700;letter-spacing:.02em;border:1.5px solid #ddd0f7}
+.anggota h3{font-size:19px;margin-bottom:2px}
+.anggota p{color:var(--redup);font-size:14.5px;display:flex;align-items:center;gap:7px}
+.anggota p::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--ungu);flex:none}
+.fakultas{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px;padding:16px 20px;
+  border-block:1px solid var(--garis);text-align:left}
+.fakultas .ikon-fak{flex:none;width:42px;height:42px;border-radius:50%;background:var(--ungu-lembut);display:grid;place-items:center}
+.fakultas b{display:block;font-size:16.5px;line-height:1.3}
+.fakultas small{display:block;color:var(--redup);font-size:13.5px;line-height:1.45}
+@media(max-width:860px){.anggota-grid{grid-template-columns:1fr;max-width:480px;margin:0 auto}.anggota{padding:17px 18px}}
+
+/* penutup */
+.penutup{text-align:center;padding:80px 0 88px}
+.penutup-kartu{max-width:760px;margin:0 auto;background:#fff;border:1px solid var(--garis);border-radius:24px;
+  padding:52px 36px 44px;box-shadow:0 12px 30px rgba(23,16,48,.07)}
+.logo-penutup{width:104px;height:104px;margin:0 auto 24px;border-radius:50%;background:#fff;
+  border:1px solid var(--garis);box-shadow:0 8px 20px rgba(23,16,48,.10);display:grid;place-items:center}
+.logo-penutup img{width:88px;height:88px;aspect-ratio:1;border-radius:50%;object-fit:cover;display:block}
+.penutup h2{font-size:clamp(30px,5vw,42px);max-width:560px;margin:0 auto 14px}
+.penutup .sub{margin:0 auto 28px}
+.btn.besar{font-size:18px;padding:16px 32px;border-radius:14px}
+.penutup-poin{display:flex;justify-content:center;gap:10px 26px;flex-wrap:wrap;margin-top:28px;
+  padding-top:22px;border-top:1px solid var(--garis);font-size:14px;color:var(--redup)}
+.penutup-poin span{display:inline-flex;align-items:center;gap:8px}
+.penutup-poin span::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--hijau);flex:none}
+.alamat{margin-top:16px;font-size:15px;color:var(--redup)}
+@media(max-width:560px){.penutup{padding:56px 0 64px}.penutup-kartu{padding:38px 22px 34px}
+  .logo-penutup{width:88px;height:88px}.logo-penutup img{width:74px;height:74px}}
+footer{border-top:1px solid var(--garis);padding:28px 0;font-size:14px;color:var(--redup)}
+footer .bungkus{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+footer a{margin-left:auto}
+
+@media(max-width:860px){
+  .hero-grid,.contoh-grid,.aman-grid{grid-template-columns:1fr}
+  .kartu3,.langkah,.grid-fitur{grid-template-columns:1fr}
+  .nav .tautan{gap:14px}
+  section{padding:54px 0}
+  .hero{padding:44px 0 60px}
+}
+@media(min-width:861px) and (max-width:1020px){
+  .grid-fitur,.kartu3,.langkah{grid-template-columns:repeat(2,1fr)}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .muncul{opacity:1;transform:none;transition:none}
+  .isi,.grafik i{transition:none}
+  .btn{transition:none}
+}
+
+/* ===== interaktif ===== */
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid #a78bfa;outline-offset:2px;border-radius:8px}
+.panel-hp{display:none;min-height:438px}
+.panel-hp.aktif{display:block;animation:panelMasuk .35s var(--ease)}
+@keyframes panelMasuk{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.navbawah button{background:none;border:0;font-size:12.5px;color:var(--redup);min-height:44px;padding:4px 2px;flex:1}
+.navbawah button.aktif{color:var(--ungu);font-weight:700}
+.navbawah button.tambah{flex:none;width:44px;height:44px;border-radius:50%;background:var(--ungu);color:#fff;font-size:24px;line-height:1;margin-top:-18px;transition:transform .12s var(--ease)}
+.navbawah button.tambah:active{transform:scale(.92)}
+.petunjuk{font-size:13px;color:var(--redup);text-align:center;margin-top:10px}
+.trx{display:flex;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px dashed var(--garis);font-size:14px;animation:panelMasuk .3s var(--ease)}
+.trx:last-child{border-bottom:0}
+.trx span{color:var(--redup)}
+.trx b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.chip-grup{display:grid;gap:8px;margin-top:12px}
+.chip-catat{min-height:48px;border:1.5px solid var(--ungu);background:#fff;color:var(--ungu);border-radius:12px;font-weight:600;font-size:14px;padding:10px 14px;display:flex;justify-content:space-between;transition:transform .12s var(--ease),background .15s}
+.chip-catat:hover{background:var(--ungu-lembut)}
+.chip-catat:active{transform:scale(.98)}
+.chip-catat:disabled{opacity:.45;cursor:not-allowed;border-color:var(--garis);color:var(--redup);background:var(--latar)}
+.chip-catat:disabled:active{transform:none}
+.btn-kecil{min-height:44px;border:0;background:none;color:var(--redup);font-size:14px;font-weight:600;text-decoration:underline;padding:8px}
+.status-mini{font-size:13.5px;color:var(--redup);min-height:20px;margin-top:10px}
+.peserta{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px dashed var(--garis);font-size:14px}
+.peserta:last-of-type{border-bottom:0}
+.peserta b{margin-left:auto;font-variant-numeric:tabular-nums}
+.pill-bayar{min-height:44px;min-width:76px;border-radius:999px;border:1.5px solid #f3c2c2;background:#fdf0f0;color:var(--merah);font-weight:600;font-size:13px;padding:8px 12px;transition:background .15s,color .15s,border-color .15s}
+.pill-bayar[aria-pressed="true"]{background:var(--ungu);border-color:var(--ungu);color:#fff}
+.grafik button{flex:1;height:100%;background:none;border:0;display:flex;align-items:flex-end;padding:0;min-height:44px}
+.grafik button i{width:100%;flex:none}
+.grafik button.pilih i{background:var(--ungu-gelap);box-shadow:0 0 0 2px #c9b8f2}
+.nilai-grafik{font-size:13px;color:var(--redup);min-height:19px;margin-top:8px;text-align:center;font-variant-numeric:tabular-nums}
+.nilai-grafik b{color:var(--tinta)}
+/* kalkulator */
+.kontrol{padding:12px 0;border-bottom:1px dashed var(--garis)}
+.kontrol-kepala{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:15px}
+.kontrol-kepala label{color:var(--redup)}
+.kontrol input[type=number]{width:132px;min-height:44px;border:1.5px solid var(--garis);border-radius:10px;padding:8px 10px;font:inherit;font-weight:600;font-variant-numeric:tabular-nums;text-align:right;background:#fff;color:var(--tinta)}
+.kontrol input[type=range]{width:100%;height:44px;accent-color:var(--ungu);cursor:pointer}
+.hasil-kalk{padding-top:18px}
+.hasil-kalk .angka{font-size:34px;font-weight:700;color:var(--ungu);letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.15}
+.pill-status{display:inline-block;border-radius:999px;padding:5px 13px;font-size:13px;font-weight:700;margin-left:10px;vertical-align:middle}
+.pill-status.awet{background:#e7f6ec;color:var(--hijau)}
+.pill-status.ketat{background:#fdf3e3;color:var(--amber)}
+.pill-status.minus{background:#fdf0f0;color:var(--merah)}
+.rel-jatah{height:12px;background:var(--ungu-lembut);border-radius:99px;overflow:hidden;margin:14px 0 10px}
+.isi-jatah{height:100%;width:100%;background:var(--ungu);border-radius:99px;transform:scaleX(.55);transform-origin:left;transition:transform .15s var(--ease),background .3s}
+.isi-jatah.ketat{background:#d97706}.isi-jatah.minus{background:var(--merah)}
+/* tab fitur + split */
+.tab-fitur{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 12px;margin-top:30px;scrollbar-width:none}
+.tab-fitur::-webkit-scrollbar{display:none}
+.tab-fitur button{flex:none;min-height:48px;border:1.5px solid var(--garis);background:#fff;color:var(--redup);border-radius:999px;padding:11px 20px;font-weight:600;font-size:15px;transition:background .15s,color .15s,border-color .15s,transform .12s var(--ease)}
+.tab-fitur button:active{transform:scale(.97)}
+.tab-fitur button.aktif{background:var(--ungu);border-color:var(--ungu);color:#fff}
+.panel-fitur{display:none;min-height:360px;background:var(--latar);border:1px solid var(--garis);border-radius:20px;padding:28px}
+.panel-fitur.aktif{display:block;animation:panelMasuk .35s var(--ease)}
+.panel-fitur h3{font-size:21px;margin-bottom:8px}
+.panel-fitur p{color:var(--redup);max-width:640px}
+.contoh-fitur{margin-top:18px;background:#fff;border:1px solid var(--garis);border-radius:16px;padding:20px;max-width:560px}
+.angka-besar{font-size:30px;font-weight:700;color:var(--ungu);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stepper{display:flex;align-items:center;gap:14px;margin-top:6px}
+.stepper button{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--ungu);background:#fff;color:var(--ungu);font-size:22px;font-weight:700;line-height:1;transition:transform .12s var(--ease),background .15s}
+.stepper button:hover{background:var(--ungu-lembut)}
+.stepper button:active{transform:scale(.92)}
+.stepper output{font-size:20px;font-weight:700;min-width:88px;text-align:center;font-variant-numeric:tabular-nums}
+.grafik-besar{display:flex;align-items:flex-end;gap:10px;height:150px;margin-top:14px}
+.grafik-besar button{flex:1;height:100%;background:none;border:0;display:flex;align-items:flex-end;padding:0;min-height:44px}
+.grafik-besar i{width:100%;height:100%;background:#c9b8f2;border-radius:8px 8px 3px 3px;transform-origin:bottom;transition:transform .55s var(--ease),background .2s}
+.grafik-besar button.pilih i{background:var(--ungu)}
+.grafik-besar-ket{display:flex;gap:10px;font-size:12.5px;color:var(--redup);margin-top:6px}
+.grafik-besar-ket span{flex:1;text-align:center}
+@media(prefers-reduced-motion:reduce){
+  .panel-hp.aktif,.panel-fitur.aktif,.trx{animation:none}
+  .isi-jatah,.grafik-besar i,.chip-catat,.tab-fitur button,.navbawah button.tambah,.stepper button,
+  .pill-bayar,.anggota,.layar .geser-hint,.nav .tautan a{transition:none}
+  .nav .tautan a:hover{color:var(--redup)}
+  .anggota:hover{transform:none;box-shadow:none}
+  .isi,.grafik i{transition-delay:0s}
+}
+.petunjuk-geser{display:block;font-size:13px;color:var(--redup);margin-top:24px}
+.tab-fitur{mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:860px){.nav{gap:8px}.nav .tautan{gap:12px}.nav .tautan a{font-size:13.5px}.nav .btn.kecil{padding:8px 12px;font-size:13.5px}}
+@media(max-width:400px){.kontrol-kepala{flex-direction:column;align-items:stretch;gap:6px}.kontrol input[type=number]{width:100%}.hasil-kalk .angka{font-size:28px}.pill-status{margin-left:0;margin-top:6px}.hitung{padding:20px}.panel-fitur{padding:22px;min-height:420px}}
+
+/* ===== perbaikan header + mini phone (screenshot HP) ===== */
+html,body{overflow-x:clip}
+.bungkus{width:100%}
+header .nav{min-width:0}
+header .nav img,header .nav b{flex:none}
+header .nav .tautan{min-width:0}
+header .nav a.btn{color:#fff;white-space:nowrap;flex:none}
+header .nav a.btn:hover{color:#fff;background:var(--ungu-gelap)}
+.hp-wrap{flex-direction:column;align-items:center;min-width:0}
+.hp{width:min(340px,100%)}
+.layar{position:relative;display:flex;flex-direction:column;height:min(620px,calc(100svh - 40px));min-height:min(520px,calc(100svh - 40px));padding:16px 14px 12px}
+.layar .atas{flex:none}
+.panel-hp{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c9b8f2 transparent;padding-bottom:6px}
+.panel-hp::-webkit-scrollbar{width:4px}.panel-hp::-webkit-scrollbar-thumb{background:#c9b8f2;border-radius:99px}
+.navbawah{flex:none;display:grid;grid-template-columns:1fr 1fr 52px 1fr;align-items:center;
+  background:var(--latar);border-top:1px solid var(--garis);padding:8px 2px 2px;margin-top:8px;position:relative}
+.navbawah button{min-width:0}
+.navbawah button.tambah{justify-self:center;margin-top:-24px;border:4px solid var(--latar);box-shadow:0 6px 14px rgba(109,40,217,.30)}
+.petunjuk{margin-top:14px}
+.layar .geser-hint{position:absolute;left:50%;bottom:76px;transform:translate(-50%,6px);z-index:3;
+  background:var(--tinta);color:#fff;font-size:12px;font-weight:600;line-height:1;padding:7px 12px;border-radius:999px;
+  opacity:0;pointer-events:none;transition:opacity .2s var(--ease),transform .2s var(--ease);white-space:nowrap}
+.layar.ada-lanjutan .geser-hint{opacity:.92;transform:translate(-50%,0)}
+.layar.ada-lanjutan .panel-hp.aktif{-webkit-mask-image:linear-gradient(180deg,#000 calc(100% - 34px),transparent);
+  mask-image:linear-gradient(180deg,#000 calc(100% - 34px),transparent)}
+.trx{padding:8px 0}
+.peserta{gap:8px}
+.peserta span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pill-bayar{flex:none}
+@media(max-width:480px){
+  .bungkus{padding:0 16px}
+  header .nav{gap:8px;padding:10px 0}
+  header .nav img{width:32px;height:32px}
+  header .nav b{font-size:16px}
+  .layar{height:min(600px,calc(100svh - 32px));min-height:min(500px,calc(100svh - 32px))}
+}
+@media(max-width:360px){
+  .bungkus{padding:0 14px}
+  header .nav b{font-size:15px}
+  header .nav a.btn.kecil{padding:8px 11px;font-size:13.5px}
+}
+/* nav mobile: tautan bagian tetap ada, baris kedua ringkas */
+@media(max-width:480px){
+  header .nav{flex-wrap:wrap;row-gap:2px;padding:10px 0 6px}
+  header .nav a.btn.kecil{margin-left:auto;padding:9px 14px;font-size:14px}
+  header .nav .tautan{order:3;flex:1 1 100%;margin-left:0;gap:4px;justify-content:space-between;
+    border-top:1px solid var(--garis);padding-top:4px}
+  header .nav .tautan a{font-size:13.5px;padding:8px 6px;min-height:40px;display:inline-flex;align-items:center}
+  section{scroll-margin-top:128px}
+}
+/* layar pendek / landscape: mockup mengikuti svh, panel bergeser di dalam */
+@media(max-height:560px){
+  .layar{height:calc(100svh - 24px);min-height:0;padding:12px 12px 10px}
+  .dompet{padding:13px 15px}.dompet .sisa{font-size:24px}
+  .layar .geser-hint{bottom:70px}
+  .hero{padding:36px 0 48px}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bungkus nav">
+    <img id="logo-utama" width="36" height="36" src="data:image/png;base64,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" alt="Logo DailySaku">
+    <b>DailySaku</b>
+    <nav class="tautan" aria-label="Navigasi utama">
+      <a href="#cara">Cara kerja</a>
+      <a href="#fitur">Fitur</a>
+      <a href="#aman">Keamanan</a>
+    </nav>
+    <a class="btn kecil" href="https://dailysaku.github.io/DailySaku/">Buka aplikasi</a>
+  </div>
+</header>
+
+<main>
+<!-- HERO -->
+<div class="hero">
+  <div class="bungkus hero-grid">
+    <div>
+      <span class="label muncul">Keuangan harian</span>
+      <h1 class="muncul d1">Uang saku awet <em>sampai akhir bulan.</em></h1>
+      <p class="sub muncul d2">DailySaku menghitung jatah aman harianmu dari uang saku, sisa bulan lalu, pemasukan lain, dan pengeluaran yang sudah tercatat. Kamu tahu persis berapa yang boleh dipakai hari ini, tanpa menebak-nebak.</p>
+      <div class="hero-cta muncul d3">
+        <a class="btn" href="https://dailysaku.github.io/DailySaku/">Coba DailySaku sekarang</a>
+        <a class="btn garis" href="#cara">Lihat cara kerjanya</a>
+      </div>
+      <p class="hero-catatan muncul d3">Langsung dari browser, tanpa instal. Data tersimpan di perangkatmu. Backup manual selalu tersedia; backup Google Drive sudah final dan bisa dipakai akun Google siapa pun.</p>
+      <div class="hero-poin muncul d4">
+        <div><b>Jatah aman harian</b>dihitung otomatis</div>
+        <div><b>Backup</b>manual, Drive untuk siapa pun</div>
+        <div><b>HP, tablet, desktop</b>satu alamat web</div>
+      </div>
+    </div>
+    <div class="hp-wrap muncul d2" aria-label="Contoh interaktif tampilan aplikasi DailySaku">
+      <div class="hp"><div class="layar">
+        <div class="atas"><img data-logo width="30" height="30" alt=""><b>DailySaku</b><span>Ringkasan</span></div>
+        <div class="panel-hp aktif" id="panel-ringkasan" role="tabpanel" aria-labelledby="tab-panel-ringkasan" >
+        <div class="dompet">
+          <small>Sisa uang bulan ini</small>
+          <div class="sisa" id="hp-sisa" data-angka="1240000" data-format="rp">Rp1.240.000</div>
+          <div class="jatah">Jatah aman hari ini<br><b id="hp-jatah" data-angka="62000" data-format="rp">Rp62.000</b></div>
+        </div>
+        <div class="mini">
+          <h4>Budget bulanan</h4>
+          <div class="baris-budget"><div class="ket">Makan <span>Rp540k / Rp900k</span></div>
+            <div class="rel"><div class="isi" data-lebar="60"></div></div></div>
+          <div class="baris-budget"><div class="ket">Transport <span>Rp120k / Rp300k</span></div>
+            <div class="rel"><div class="isi hijau" data-lebar="40"></div></div></div>
+          <div class="baris-budget"><div class="ket">Hiburan <span>Rp170k / Rp200k</span></div>
+            <div class="rel"><div class="isi amber" data-lebar="85"></div></div></div>
+        </div>
+        <div class="mini">
+          <h4>Pengeluaran 6 bulan</h4>
+          <div class="grafik" id="grafik-hp">
+            <button type="button" data-bulan="Juli" data-nilai="Rp812.000" aria-label="Juli, pengeluaran contoh Rp812.000"><i class="pucat" data-tinggi="45"></i></button>
+            <button type="button" data-bulan="Agustus" data-nilai="Rp1.118.000" aria-label="Agustus, pengeluaran contoh Rp1.118.000"><i class="pucat" data-tinggi="62"></i></button>
+            <button type="button" data-bulan="September" data-nilai="Rp938.000" aria-label="September, pengeluaran contoh Rp938.000"><i class="pucat" data-tinggi="52"></i></button>
+            <button type="button" data-bulan="Oktober" data-nilai="Rp1.263.000" aria-label="Oktober, pengeluaran contoh Rp1.263.000"><i class="pucat" data-tinggi="70"></i></button>
+            <button type="button" data-bulan="November" data-nilai="Rp1.046.000" aria-label="November, pengeluaran contoh Rp1.046.000"><i class="pucat" data-tinggi="58"></i></button>
+            <button type="button" data-bulan="Desember" data-nilai="Rp1.443.000" aria-label="Desember, pengeluaran contoh Rp1.443.000"><i data-tinggi="80"></i></button>
+          </div>
+          <div class="grafik-ket"><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span></div>
+          <p class="nilai-grafik" id="nilai-grafik-hp" aria-live="polite">Ketuk batang untuk lihat pengeluaran bulan itu.</p>
+        </div>
+        </div>
+        <div class="panel-hp" id="panel-transaksi" role="tabpanel" aria-labelledby="tab-panel-transaksi"  hidden>
+          <div class="mini">
+            <h4>Transaksi terakhir</h4>
+            <div id="daftar-trx">
+              <div class="trx"><div>Makan siang<br><span>Makan</span></div><b>−Rp22.000</b></div>
+              <div class="trx"><div>Uang saku<br><span>Pemasukan</span></div><b>+Rp2.000.000</b></div>
+            </div>
+          </div>
+          <div class="mini">
+            <h4>Coba catat pengeluaran</h4>
+            <div class="chip-grup">
+              <button type="button" class="chip-catat" data-catat="Makan" data-nominal="25000"><span>Makan</span><span>−Rp25.000</span></button>
+              <button type="button" class="chip-catat" data-catat="Kopi" data-nominal="18000"><span>Kopi</span><span>−Rp18.000</span></button>
+              <button type="button" class="chip-catat" data-catat="Transport" data-nominal="10000"><span>Transport</span><span>−Rp10.000</span></button>
+            </div>
+            <p class="status-mini" id="status-catat" aria-live="polite">Saldo dan jatah di tab Ringkasan ikut berubah.</p>
+            <button type="button" class="btn-kecil" id="reset-hp">Ulangi contoh</button>
+          </div>
+        </div>
+        <div class="panel-hp" id="panel-split" role="tabpanel" aria-labelledby="tab-panel-split"  hidden>
+          <div class="mini">
+            <h4>Patungan makan · Rp180.000 · 4 orang</h4>
+            <div class="peserta"><span>Kamu</span><b>Rp45.000</b><button type="button" class="pill-bayar" aria-pressed="true">Lunas</button></div>
+            <div class="peserta"><span>Rani</span><b>Rp45.000</b><button type="button" class="pill-bayar" aria-pressed="true">Lunas</button></div>
+            <div class="peserta"><span>Bimo</span><b>Rp45.000</b><button type="button" class="pill-bayar" aria-pressed="false">Belum</button></div>
+            <div class="peserta"><span>Sinta</span><b>Rp45.000</b><button type="button" class="pill-bayar" aria-pressed="false">Belum</button></div>
+            <p class="status-mini" id="status-split" aria-live="polite">2 dari 4 sudah lunas. Ketuk status untuk mengubahnya.</p>
+          </div>
+          <div class="mini">
+            <h4>Bagianmu tercatat sendiri</h4>
+            <p style="font-size:14px;color:var(--redup)">Rp45.000 bagianmu langsung masuk pengeluaran. Yang belum bayar tetap terlihat, tidak tenggelam di chat.</p>
+          </div>
+        </div>
+        <span class="geser-hint" aria-hidden="true">Geser ke bawah ↓</span>
+        <div class="navbawah" role="tablist" aria-label="Menu contoh aplikasi">
+          <button type="button" role="tab" class="aktif" aria-selected="true" data-panel="panel-ringkasan" id="tab-panel-ringkasan" aria-controls="panel-ringkasan">Ringkasan</button>
+          <button type="button" role="tab" aria-selected="false" data-panel="panel-transaksi" id="tab-panel-transaksi" aria-controls="panel-transaksi">Transaksi</button>
+          <button type="button" class="tambah" data-panel="panel-transaksi" aria-label="Catat transaksi contoh">+</button>
+          <button type="button" role="tab" aria-selected="false" data-panel="panel-split" id="tab-panel-split" aria-controls="panel-split">Split Bill</button>
+        </div>
+      </div></div>
+      <p class="petunjuk">Contoh ini bisa diketuk. Coba tab dan tombolnya, panel di dalam layar bisa digeser ke bawah.</p>
+    </div>
+  </div>
+</div>
+
+<!-- MASALAH -->
+<section class="masalah">
+  <div class="bungkus">
+    <span class="label muncul">Masalahnya</span>
+    <h2 class="muncul d1">Uang saku habis, tapi tidak tahu ke mana</h2>
+    <p class="sub muncul d2">Awal bulan terasa kaya, pertengahan mulai waswas, akhir bulan makan seadanya. Bukan karena boros, tapi karena tidak ada angka yang memandu keputusan harian.</p>
+    <div class="kartu3">
+      <div class="kartu muncul d1">
+        <div class="ikon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+        <h3>Tidak tahu jatah hari ini</h3>
+        <p>Saldo terlihat besar, padahal kos, pulsa, dan transport belum terbayar. Sekali jajan besar, sisa bulan ikut goyang.</p>
+      </div>
+      <div class="kartu muncul d2">
+        <div class="ikon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round"><path d="M4 19V5"/><path d="M4 15c3-2 5 2 8 0s5 2 8 0V5c-3 2-5-2-8 0S7 3 4 5"/></svg></div>
+        <h3>Catatan tercecer</h3>
+        <p>Hutang teman, patungan makan, dan target nabung hidup di kepala dan chat yang tenggelam. Tidak ada satu tempat yang rapi.</p>
+      </div>
+      <div class="kartu muncul d3">
+        <div class="ikon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div>
+        <h3>Aplikasi keuangan terasa berat</h3>
+        <p>Terlalu banyak menu untuk kebutuhan sederhana: uang saku masuk sebulan sekali, lalu harus cukup sampai bulan berikutnya.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARA KERJA -->
+<section id="cara">
+  <div class="bungkus">
+    <span class="label muncul">Cara kerja</span>
+    <h2 class="muncul d1">Kenalan sekali, dipandu setiap hari</h2>
+    <p class="sub muncul d2">Tidak ada formulir panjang. DailySaku bertanya seperlunya, lalu menghitung sisanya untukmu.</p>
+    <div class="langkah">
+      <div class="kartu muncul d1"><span class="nomor">1</span>
+        <h3>Ceritakan uang sakumu</h3>
+        <p>Nama panggilan, jumlah dan tanggal uang saku, pengeluaran tetap seperti makan, kos, dan pulsa, lalu target tabungan. Empat langkah singkat.</p>
+      </div>
+      <div class="kartu muncul d2"><span class="nomor">2</span>
+        <h3>Budget terbentuk sendiri</h3>
+        <p>Pengeluaran tetapmu menjadi budget per kategori, terpisah dari hitungan jatah. Makan harian dan transport mingguan dihitung setara sebulan untuk budgetnya.</p>
+      </div>
+      <div class="kartu muncul d3"><span class="nomor">3</span>
+        <h3>Ikuti jatah aman harian</h3>
+        <p>Setiap hari kamu melihat satu angka: yang aman dipakai hari ini. Sisa bulan lalu ikut terbawa, minus pun ikut mengurangi jatah sampai tertutup.</p>
+      </div>
+    </div>
+    <p class="muncul d3" style="margin-top:32px"><a class="btn" href="https://dailysaku.github.io/DailySaku/">Mulai kenalan dengan DailySaku</a></p>
+  </div>
+</section>
+
+<!-- FITUR -->
+<section class="fitur" id="fitur">
+  <div class="bungkus">
+    <span class="label muncul">Fitur</span>
+    <h2 class="muncul d1">Semua kebutuhan uang saku, satu tempat</h2>
+    <p class="sub muncul d2">Dirancang untuk ritme harianmu: uang masuk bulanan, pengeluaran kecil-kecil setiap hari, patungan dan hutang di sela-selanya.</p>
+
+    <p class="petunjuk-geser">Geser untuk fitur lain →</p>
+    <div class="tab-fitur muncul d2" role="tablist" aria-label="Jelajahi fitur">
+      <button type="button" role="tab" class="aktif" aria-selected="true" data-panel="fitur-jatah" id="tab-fitur-jatah" aria-controls="fitur-jatah">Jatah aman</button>
+      <button type="button" role="tab" aria-selected="false" data-panel="fitur-budget" id="tab-fitur-budget" aria-controls="fitur-budget">Budget</button>
+      <button type="button" role="tab" aria-selected="false" data-panel="fitur-tabungan" id="tab-fitur-tabungan" aria-controls="fitur-tabungan">Tabungan</button>
+      <button type="button" role="tab" aria-selected="false" data-panel="fitur-hutang" id="tab-fitur-hutang" aria-controls="fitur-hutang">Hutang</button>
+      <button type="button" role="tab" aria-selected="false" data-panel="fitur-split" id="tab-fitur-split" aria-controls="fitur-split">Split bill</button>
+      <button type="button" role="tab" aria-selected="false" data-panel="fitur-grafik" id="tab-fitur-grafik" aria-controls="fitur-grafik">Grafik</button>
+    </div>
+    <div class="panel-fitur aktif" id="fitur-jatah" role="tabpanel" aria-labelledby="tab-fitur-jatah">
+      <h3>Jatah aman harian</h3>
+      <p>Satu angka untuk hari ini, dihitung dari sisa uang dan sisa hari. Coba sendiri di kalkulator di bawah, atau langsung dengan angkamu di aplikasi.</p>
+      <div class="contoh-fitur"><div style="color:var(--redup);font-size:14px">Jatah aman hari ini</div><div class="angka-besar">Rp62.000</div><p style="font-size:14px">Sisa Rp1.240.000 dibagi 20 hari sampai uang saku berikutnya. Belanja di bawah angka ini, sisamu cukup sampai tanggal itu.</p></div>
+    </div>
+    <div class="panel-fitur" id="fitur-budget" role="tabpanel" aria-labelledby="tab-fitur-budget" hidden>
+      <h3>Budget per kategori</h3>
+      <p>Pengeluaran tetapmu menjadi budget. Statusnya terbaca sekilas, tanpa membuka laporan.</p>
+      <div class="contoh-fitur">
+        <div class="baris-budget"><div class="ket">Makan <span>Rp540k / Rp900k · aman</span></div><div class="rel"><div class="isi" style="transform:scaleX(0.6)"></div></div></div>
+        <div class="baris-budget"><div class="ket">Transport <span>Rp120k / Rp300k · aman</span></div><div class="rel"><div class="isi hijau" style="transform:scaleX(0.4)"></div></div></div>
+        <div class="baris-budget"><div class="ket">Hiburan <span>Rp170k / Rp200k · mepet</span></div><div class="rel"><div class="isi amber" style="transform:scaleX(0.85)"></div></div></div>
+      </div>
+    </div>
+    <div class="panel-fitur" id="fitur-tabungan" role="tabpanel" aria-labelledby="tab-fitur-tabungan" hidden>
+      <h3>Target tabungan</h3>
+      <p>Beberapa target sekaligus dengan prioritas. Setoran langsung mengurangi saldo, jadi jatah harianmu tidak berbohong.</p>
+      <div class="contoh-fitur">
+        <div class="baris-budget"><div class="ket">Laptop baru <span>Rp1,8 Juta / Rp4 Juta</span></div><div class="rel"><div class="isi" style="transform:scaleX(0.45)"></div></div></div>
+        <div class="baris-budget"><div class="ket">Dana darurat <span>Rp350k / Rp500k</span></div><div class="rel"><div class="isi hijau" style="transform:scaleX(0.7)"></div></div></div>
+      </div>
+    </div>
+    <div class="panel-fitur" id="fitur-hutang" role="tabpanel" aria-labelledby="tab-fitur-hutang" hidden>
+      <h3>Hutang dan piutang</h3>
+      <p>Bayar sebagian pun bisa. Setiap pembayaran otomatis tercatat ke saldo, sisanya tetap terlihat sampai lunas.</p>
+      <div class="contoh-fitur">
+        <div class="trx"><div>Bimo berhutang ke kamu<br><span>Sudah kembali Rp50.000</span></div><b>Sisa Rp70.000</b></div>
+        <div class="trx"><div>Kamu berhutang ke Rani<br><span>Belum dibayar</span></div><b>Rp40.000</b></div>
+      </div>
+    </div>
+    <div class="panel-fitur" id="fitur-split" role="tabpanel" aria-labelledby="tab-fitur-split" hidden>
+      <h3>Split bill, coba hitung sendiri</h3>
+      <p>Geser total patungan dan jumlah orangnya. Di aplikasi, bagianmu tercatat sebagai pengeluaran dan status bayar tiap orang terpantau.</p>
+      <div class="contoh-fitur">
+        <div class="kontrol" style="padding-top:0">
+          <div class="kontrol-kepala"><label for="split-total-angka">Total patungan</label>
+          <input type="number" id="split-total-angka" value="180000" min="0" max="5000000" step="5000" inputmode="numeric"></div>
+          <input type="range" id="split-total" min="20000" max="1000000" step="5000" value="180000" aria-label="Total patungan">
+        </div>
+        <div class="kontrol">
+          <div class="kontrol-kepala"><span style="color:var(--redup)">Jumlah orang</span></div>
+          <div class="stepper">
+            <button type="button" id="split-kurang" aria-label="Kurangi jumlah orang">−</button>
+            <output id="split-orang" aria-live="polite">4 orang</output>
+            <button type="button" id="split-tambah" aria-label="Tambah jumlah orang">+</button>
+          </div>
+        </div>
+        <div class="hasil-kalk">
+          <div style="color:var(--redup);font-size:14px">Per orang</div>
+          <div class="angka" id="split-hasil">Rp45.000</div>
+          <p class="catatan-kecil" id="split-catatan">Rp180.000 dibagi 4 orang.</p>
+        </div>
+      </div>
+    </div>
+    <div class="panel-fitur" id="fitur-grafik" role="tabpanel" aria-labelledby="tab-fitur-grafik" hidden>
+      <h3>Grafik 6 bulan</h3>
+      <p>Pola belanjamu terlihat dalam sekali pandang, batang atau kurva. Ketuk atau arahkan ke batang untuk melihat nilainya.</p>
+      <div class="contoh-fitur">
+        <div class="grafik-besar" id="grafik-besar">
+          <button type="button" data-bulan="Juli" data-nilai="Rp812.000" aria-label="Juli, pengeluaran contoh Rp812.000"><i style="transform:scaleY(0.45)"></i></button>
+          <button type="button" data-bulan="Agustus" data-nilai="Rp1.118.000" aria-label="Agustus, pengeluaran contoh Rp1.118.000"><i style="transform:scaleY(0.62)"></i></button>
+          <button type="button" data-bulan="September" data-nilai="Rp938.000" aria-label="September, pengeluaran contoh Rp938.000"><i style="transform:scaleY(0.52)"></i></button>
+          <button type="button" data-bulan="Oktober" data-nilai="Rp1.263.000" aria-label="Oktober, pengeluaran contoh Rp1.263.000"><i style="transform:scaleY(0.7)"></i></button>
+          <button type="button" data-bulan="November" data-nilai="Rp1.046.000" aria-label="November, pengeluaran contoh Rp1.046.000"><i style="transform:scaleY(0.58)"></i></button>
+          <button type="button" data-bulan="Desember" data-nilai="Rp1.443.000" aria-label="Desember, pengeluaran contoh Rp1.443.000"><i style="transform:scaleY(0.8)"></i></button>
+        </div>
+        <div class="grafik-besar-ket"><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span></div>
+        <p class="nilai-grafik" id="nilai-grafik-besar" aria-live="polite">Ketuk batang untuk lihat pengeluaran bulan itu.</p>
+      </div>
+    </div>
+    <div class="grid-fitur">
+      <div class="kartu muncul d1"><h3>Jatah aman harian</h3><p>Sisa uang dibagi sisa hari, lengkap dengan perkiraan kapan uang habis bila pola belanjamu berlanjut.</p></div>
+      <div class="kartu muncul d2"><h3>Budget per kategori</h3><p>Makan, kos, transport, hiburan, atau kategori buatanmu sendiri. Statusnya jelas: aman, mepet, atau lewat.</p></div>
+      <div class="kartu muncul d3"><h3>Target tabungan</h3><p>Beberapa target sekaligus dengan prioritas. Setiap setoran langsung mengurangi saldo, jadi angkanya selalu jujur.</p></div>
+      <div class="kartu muncul d1"><h3>Hutang dan piutang</h3><p>Catat siapa berhutang ke siapa, bayar sebagian pun bisa. Setiap pembayaran otomatis tercatat ke saldo.</p></div>
+      <div class="kartu muncul d2"><h3>Split bill</h3><p>Patungan makan atau keperluan bersama dibagi per orang. Bagianmu tercatat sebagai pengeluaran, yang belum bayar terlihat jelas.</p></div>
+      <div class="kartu muncul d3"><h3>Grafik dan laporan</h3><p>Pengeluaran enam bulan dalam batang atau kurva, plus laporan bulanan yang rumusnya sama persis dengan dashboard.</p></div>
+      <div class="kartu muncul d1"><h3>Pengeluaran berulang</h3><p>Kos, langganan, dan pulsa yang jadwalnya terlewat tercatat saat aplikasi dibuka, sesuai jadwal harian, mingguan, atau bulanan yang kamu tetapkan.</p></div>
+      <div class="kartu muncul d2"><h3>Pengingat dan tur</h3><p>Pengingat visual untuk budget mepet dan backup. Pengguna baru dipandu tur interaktif yang menyorot fitur satu per satu.</p></div>
+      <div class="kartu muncul d3"><h3>Mode gelap, semua layar</h3><p>Tampilan menyesuaikan HP, tablet, dan desktop. Mode gelap untuk mencatat pengeluaran tengah malam tanpa silau.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTOH -->
+<section>
+  <div class="bungkus contoh-grid">
+    <div>
+      <span class="label muncul">Coba sendiri</span>
+      <h2 class="muncul d1">Satu angka yang menjawab, "hari ini boleh jajan berapa?"</h2>
+      <p class="sub muncul d2">DailySaku tidak menyuruhmu hemat secara abstrak. Rumusnya persis aplikasi: uang saku ditambah sisa terbawa dan pemasukan lain, dikurangi pengeluaran yang sudah tercatat, lalu dibagi hari sampai uang saku berikutnya. Pengeluaran tetap dan target tabungan tidak dicadangkan di muka; keduanya mengurangi jatah saat benar-benar tercatat. Geser angkanya, lihat jatahmu berubah.</p>
+      <p class="muncul d3" style="margin-top:26px"><a class="btn garis" href="https://dailysaku.github.io/DailySaku/">Hitung jatah amanmu</a></p>
+    </div>
+    <div class="hitung muncul d2" aria-label="Kalkulator jatah aman harian">
+      <div class="kontrol">
+        <div class="kontrol-kepala"><label for="kalk-saku-angka">Uang saku bulan ini</label>
+        <input type="number" id="kalk-saku-angka" value="2000000" min="0" max="6000000" step="50000" inputmode="numeric"></div>
+        <input type="range" id="kalk-saku" min="0" max="6000000" step="50000" value="2000000" aria-label="Uang saku bulan ini">
+      </div>
+      <div class="kontrol">
+        <div class="kontrol-kepala"><label for="kalk-sisa-angka">Sisa bulan lalu terbawa</label>
+        <input type="number" id="kalk-sisa-angka" value="150000" min="-500000" max="1500000" step="25000" inputmode="numeric"></div>
+        <input type="range" id="kalk-sisa" min="-500000" max="1500000" step="25000" value="150000" aria-label="Sisa bulan lalu terbawa">
+      </div>
+      <div class="kontrol">
+        <div class="kontrol-kepala"><label for="kalk-tetap-angka">Pemasukan lain bulan ini</label>
+        <input type="number" id="kalk-tetap-angka" value="0" min="0" max="4000000" step="25000" inputmode="numeric"></div>
+        <input type="range" id="kalk-tetap" min="0" max="4000000" step="25000" value="0" aria-label="Pemasukan lain bulan ini">
+      </div>
+      <div class="kontrol">
+        <div class="kontrol-kepala"><label for="kalk-tabungan-angka">Pengeluaran sudah tercatat</label>
+        <input type="number" id="kalk-tabungan-angka" value="910000" min="0" max="6000000" step="25000" inputmode="numeric"></div>
+        <input type="range" id="kalk-tabungan" min="0" max="6000000" step="25000" value="910000" aria-label="Pengeluaran sudah tercatat">
+      </div>
+      <div class="kontrol">
+        <div class="kontrol-kepala"><label for="kalk-hari-angka">Hari sampai uang saku berikutnya</label>
+        <input type="number" id="kalk-hari-angka" value="20" min="1" max="62" step="1" inputmode="numeric"></div>
+        <input type="range" id="kalk-hari" min="1" max="62" step="1" value="20" aria-label="Hari sampai uang saku berikutnya">
+      </div>
+      <div class="hasil-kalk">
+        <div style="color:var(--redup);font-size:14px">Jatah aman per hari<span class="pill-status awet" id="kalk-status">Rumus aplikasi</span></div>
+        <div class="angka" id="kalk-hasil">Rp62.000</div><span class="sr-only" id="kalk-live" aria-live="polite"></span>
+        <div class="rel-jatah"><div class="isi-jatah" id="kalk-bar" style="transform:scaleX(.58)"></div></div>
+        <p class="catatan-kecil" id="kalk-penjelasan">Sisa Rp1.240.000 dibagi 20 hari sampai uang saku berikutnya.</p>
+        <p class="catatan-kecil">Angka awal contoh untuk ilustrasi, semua bisa kamu ubah. Bar menunjukkan sisa dibanding total uang masuk contoh ini, hanya ilustrasi skala. Di aplikasi angka diperbarui tiap transaksi tercatat.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- KEAMANAN -->
+<section class="masalah" id="aman">
+  <div class="bungkus aman-grid">
+    <div>
+      <span class="label muncul">Keamanan data</span>
+      <h2 class="muncul d1">Datamu, aman di Drive-mu</h2>
+      <p class="sub muncul d2">Keuangan adalah urusan pribadi. DailySaku tidak menyimpan datamu di server kami, karena memang tidak ada server kami.</p>
+      <ul class="cek">
+        <li class="muncul d1"><span class="pin"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span><b>Data utama di perangkatmu.</b> Tanpa login pun bisa dipakai. Setelah halaman termuat, pencatatan jalan tanpa koneksi; login dan backup Google tetap butuh internet.</span></li>
+        <li class="muncul d2"><span class="pin"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span><b>Backup ke Google Drive untuk siapa pun.</b> Fitur ini sudah final dan publik, bisa dihubungkan dengan akun Google siapa pun. File masuk folder tersembunyi khusus aplikasi di akun itu, hanya DailySaku yang bisa membacanya. Pengguna juga tetap bisa memakai aplikasi tanpa login dan backup manual.</span></li>
+        <li class="muncul d3"><span class="pin"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span><b>Ganti HP, pulihkan backupmu.</b> Untuk akun Drive yang terhubung, login dengan akun yang sama dan backup terakhir ditawarkan untuk dipulihkan, tidak ditimpa diam-diam. Sesi Google bisa berakhir, hubungkan lagi untuk melanjutkan backup otomatis.</span></li>
+        <li class="muncul d4"><span class="pin"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg></span><span><b>Ekspor manual kapan pun.</b> Unduh backup JSON atau laporan CSV dan simpan di mana pun kamu mau.</span></li>
+      </ul>
+    </div>
+    <div class="panel-aman muncul d2">
+      <h3>Tidak perlu percaya janji kami</h3>
+      <p>Izin Google yang diminta DailySaku hanya satu: folder backup tersembunyi milik aplikasi ini di Drive-mu. Bukan seluruh Drive, bukan email, bukan kontak. Kamu bisa mencabutnya kapan pun dari pengaturan akun Google.</p>
+      <a class="btn" href="https://dailysaku.github.io/DailySaku/">Buka DailySaku</a>
+      <p class="catatan-drive"><b>Catatan jujur</b>Backup Drive sudah final dan publik untuk akun Google siapa pun; yang belum ada adalah sinkronisasi langsung antar perangkat, ini backup otomatis.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TENTANG -->
+<section class="presentasi">
+  <div class="bungkus">
+    <span class="label muncul">Tentang DailySaku</span>
+    <h2 class="muncul d1">Satu angka yang memandu harimu</h2>
+    <p class="sub muncul d2">DailySaku adalah aplikasi keuangan harian untuk mengatur uang saku: catat pemasukan dan pengeluaran, atur anggaran per kategori, pantau jatah aman harian, dan kejar target tabungan — langsung dari browser, bisa dipasang di layar utama dan dipakai offline.</p>
+    <p class="muncul d3" style="margin-top:26px"><a class="btn" href="https://dailysaku.github.io/DailySaku/">Buka DailySaku</a> <a class="btn garis" href="https://github.com/DailySaku/DailySaku">Lihat di GitHub</a></p>
+  </div>
+</section>
+
+<!-- PENUTUP -->
+<section class="penutup">
+  <div class="bungkus">
+    <div class="penutup-kartu muncul">
+      <div class="logo-penutup"><img data-logo width="88" height="88" alt="Logo DailySaku"></div>
+      <h2>Bulan ini, biar uang sakumu yang awet</h2>
+      <p class="sub">Kenalan empat langkah, lalu satu angka memandumu setiap hari. Gratis, langsung dari browser, datamu tetap milikmu.</p>
+      <p><a class="btn besar" href="https://dailysaku.github.io/DailySaku/">Buka dailysaku.github.io/DailySaku</a></p>
+      <p class="alamat">Alamat aplikasi: <a href="https://dailysaku.github.io/DailySaku/">dailysaku.github.io/DailySaku</a></p>
+      <div class="penutup-poin">
+        <span>Tanpa instal</span><span>Data utama di perangkatmu</span><span>Backup manual tersedia</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="bungkus">
+    <span>DailySaku — aplikasi keuangan harian.</span>
+    <a href="https://dailysaku.github.io/DailySaku/">dailysaku.github.io/DailySaku</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var kurangi = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function formatRp(n){ return "Rp" + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function hitungNaik(el){
+    var tujuan = parseFloat(el.getAttribute("data-angka")) || 0;
+    var rp = el.getAttribute("data-format") === "rp";
+    if (kurangi || !window.requestAnimationFrame){ el.textContent = rp ? formatRp(tujuan) : tujuan; return; }
+    var mulai = null, durasi = 600;
+    function langkah(t){
+      if (!mulai) mulai = t;
+      var p = Math.min((t - mulai) / durasi, 1);
+      var e = 1 - Math.pow(1 - p, 3);
+      if (el.dataset.batal) return;
+      el.textContent = rp ? formatRp(tujuan * e) : Math.round(tujuan * e);
+      if (p < 1) requestAnimationFrame(langkah);
+    }
+    requestAnimationFrame(langkah);
+  }
+  function aktifkan(akar){
+    akar.querySelectorAll("[data-angka]").forEach(hitungNaik);
+    akar.querySelectorAll(".isi[data-lebar]").forEach(function(b){ b.style.transform = "scaleX(" + (b.getAttribute("data-lebar")/100) + ")"; });
+    akar.querySelectorAll(".grafik i[data-tinggi]").forEach(function(b){ b.style.transform = "scaleY(" + (b.getAttribute("data-tinggi")/100) + ")"; });
+  }
+  if (!("IntersectionObserver" in window)){
+    document.querySelectorAll(".muncul").forEach(function(el){ el.classList.add("terlihat"); aktifkan(el); });
+    return;
+  }
+  var pengamat = new IntersectionObserver(function(entri){
+    entri.forEach(function(e){
+      if (!e.isIntersecting) return;
+      e.target.classList.add("terlihat");
+      aktifkan(e.target);
+      pengamat.unobserve(e.target);
+    });
+  }, {threshold: .08, rootMargin: "0px 0px -4% 0px"});
+  document.querySelectorAll(".muncul").forEach(function(el){ pengamat.observe(el); });
+  /* angka di mockup hero: aktif saat mockup terlihat */
+  var hp = document.querySelector(".hp-wrap");
+  if (hp) pengamat.observe(hp);
+})();
+</script>
+
+<script>
+(function(){
+  var kurangi = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function rp(n){ n=Math.round(n); var neg=n<0; var t=Math.abs(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,"."); return (neg?"−Rp":"Rp")+t; }
+  function $(id){ return document.getElementById(id); }
+  /* animasi angka menuju nilai, bisa disela */
+  var logoUtama=$("logo-utama");
+  if(logoUtama) document.querySelectorAll("img[data-logo]").forEach(function(im){ im.src=logoUtama.src; });
+  function animAngka(el,ke,durasi){
+    if(!el) return;
+    el.dataset.batal="1";
+    var dari=parseFloat(el.dataset.nilai||"0");
+    el.dataset.nilai=ke;
+    if(kurangi||!window.requestAnimationFrame){ el.textContent=rp(ke); return; }
+    if(el._raf) cancelAnimationFrame(el._raf);
+    var mulai=null;
+    function langkah(t){
+      if(!mulai)mulai=t;
+      var p=Math.min((t-mulai)/(durasi||300),1), e=1-Math.pow(1-p,3);
+      el.textContent=rp(dari+(ke-dari)*e);
+      if(p<1) el._raf=requestAnimationFrame(langkah);
+    }
+    el._raf=requestAnimationFrame(langkah);
+  }
+  /* tab generik: klik + panah keyboard */
+  function pasangTab(tombol){
+    function pilih(btn,fokus){
+      tombol.filter(function(b){return b.getAttribute("role")==="tab";}).forEach(function(b){
+        var aktif=b===btn;
+        b.classList.toggle("aktif",aktif);
+        if(b.getAttribute("role")==="tab"){ b.setAttribute("aria-selected",aktif?"true":"false"); b.tabIndex=aktif?0:-1; }
+        var panel=$(b.getAttribute("data-panel"));
+        if(panel){ panel.classList.toggle("aktif",aktif); panel.hidden=!aktif; }
+      });
+      if(fokus) btn.focus();
+      if(btn.closest&&btn.closest(".tab-fitur")&&btn.scrollIntoView) btn.scrollIntoView({block:"nearest",inline:"nearest",behavior:kurangi?"auto":"smooth"});
+    }
+    tombol.forEach(function(btn,i){
+      btn.addEventListener("click",function(){
+        var tujuan=btn.getAttribute("role")==="tab"?btn:tombol.filter(function(b){
+          return b.getAttribute("role")==="tab"&&b.getAttribute("data-panel")===btn.getAttribute("data-panel");
+        })[0];
+        if(tujuan) pilih(tujuan,false);
+      });
+      btn.addEventListener("keydown",function(ev){
+        var tabs=tombol.filter(function(b){return b.getAttribute("role")==="tab";});
+        var idx=tabs.indexOf(btn); if(idx<0) return;
+        var tujuan=null;
+        if(ev.key==="ArrowRight") tujuan=tabs[(idx+1)%tabs.length];
+        if(ev.key==="ArrowLeft") tujuan=tabs[(idx-1+tabs.length)%tabs.length];
+        if(tujuan){ ev.preventDefault(); pilih(tujuan,true); }
+      });
+    });
+    return pilih;
+  }
+  pasangTab(Array.prototype.slice.call(document.querySelectorAll(".navbawah button[data-panel]")));
+  pasangTab(Array.prototype.slice.call(document.querySelectorAll(".tab-fitur button[data-panel]")));
+  document.querySelectorAll('[role="tab"]').forEach(function(b){ b.tabIndex=b.classList.contains("aktif")?0:-1; });
+
+  /* mockup: catat pengeluaran */
+  var SALDO_AWAL=1240000, HARI_MOCK=20, JATAH_AWAL=Math.floor(SALDO_AWAL/HARI_MOCK), saldo=SALDO_AWAL, jatah=JATAH_AWAL;
+  var elSisa=$("hp-sisa"), elJatah=$("hp-jatah");
+  if(elSisa) elSisa.dataset.nilai=SALDO_AWAL;
+  if(elJatah) elJatah.dataset.nilai=JATAH_AWAL;
+  var daftarAwal=$("daftar-trx")?$("daftar-trx").innerHTML:"";
+  /* keadaan awal split direkam apa adanya, reset tidak menebak dari indeks */
+  var pills=Array.prototype.slice.call(document.querySelectorAll(".pill-bayar"));
+  var pillsAwal=pills.map(function(pill){ return pill.getAttribute("aria-pressed")==="true"; });
+  var statusSplitAwal=$("status-split")?$("status-split").textContent:"";
+  function segarkanCatat(){
+    document.querySelectorAll("[data-catat]").forEach(function(btn){
+      var nominal=parseInt(btn.getAttribute("data-nominal"),10);
+      btn.disabled = nominal>saldo;
+      btn.title = btn.disabled ? "Nominal melebihi sisa contoh "+rp(saldo) : "";
+    });
+  }
+  document.querySelectorAll("[data-catat]").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var nominal=parseInt(btn.getAttribute("data-nominal"),10);
+      var nama=btn.getAttribute("data-catat");
+      if(nominal>saldo){ $("status-catat").textContent=nama+" "+rp(nominal)+" melebihi sisa contoh "+rp(saldo)+", tidak dicatat."; return; }
+      saldo-=nominal; jatah=Math.floor(Math.max(0,saldo)/HARI_MOCK);
+      animAngka(elSisa,saldo); animAngka(elJatah,jatah);
+      var baris=document.createElement("div");
+      baris.className="trx";
+      baris.innerHTML="<div></div><b></b>";
+      baris.firstChild.textContent=nama;
+      var kat=document.createElement("br"); baris.firstChild.appendChild(kat);
+      var kecil=document.createElement("span"); kecil.textContent="Baru dicatat"; baris.firstChild.appendChild(kecil);
+      baris.lastChild.textContent="−"+rp(nominal);
+      var daftar=$("daftar-trx"); daftar.insertBefore(baris,daftar.firstChild); while(daftar.children.length>4) daftar.removeChild(daftar.lastChild);
+      $("status-catat").textContent = saldo>0
+        ? nama+" "+rp(nominal)+" tercatat. Sisa "+rp(saldo)+" dibagi ulang ke "+HARI_MOCK+" hari, jatah jadi "+rp(jatah)+" per hari."
+        : nama+" "+rp(nominal)+" tercatat. Sisa habis, jatah "+rp(0)+" sampai uang saku berikutnya.";
+      segarkanCatat();
+    });
+  });
+  segarkanCatat();
+  var reset=$("reset-hp");
+  if(reset) reset.addEventListener("click",function(){
+    saldo=SALDO_AWAL; jatah=JATAH_AWAL;
+    animAngka(elSisa,saldo); animAngka(elJatah,jatah);
+    $("daftar-trx").innerHTML=daftarAwal;
+    pills.forEach(function(pill,i){
+      var lunas=!!pillsAwal[i]; pill.setAttribute("aria-pressed",lunas?"true":"false"); pill.textContent=lunas?"Lunas":"Belum";
+    });
+    $("status-split").textContent=statusSplitAwal;
+    segarkanCatat();
+    $("status-catat").textContent="Contoh diulangi. Saldo dan jatah kembali seperti semula.";
+  });
+
+  /* mockup split: status bayar */
+  function statusSplit(){
+    var lunas=pills.filter(function(x){return x.getAttribute("aria-pressed")==="true";}).length;
+    $("status-split").textContent = lunas===pills.length
+      ? "Semua lunas. Patungan selesai, tidak ada yang perlu ditagih."
+      : lunas+" dari "+pills.length+" sudah lunas. Ketuk status untuk mengubahnya.";
+  }
+  pills.forEach(function(pill){
+    pill.addEventListener("click",function(){
+      var kini=pill.getAttribute("aria-pressed")==="true";
+      pill.setAttribute("aria-pressed",kini?"false":"true");
+      pill.textContent=kini?"Belum":"Lunas";
+      statusSplit();
+    });
+  });
+
+  /* grafik: ketuk/hover/fokus menampilkan nilai */
+  function pasangGrafik(idGrafik,idNilai){
+    var g=$(idGrafik), out=$(idNilai); if(!g||!out) return;
+    var batang=Array.prototype.slice.call(g.querySelectorAll("button[data-bulan]"));
+    function tampil(btn){
+      batang.forEach(function(b){ b.classList.toggle("pilih",b===btn); });
+      out.innerHTML="";
+      var b=document.createElement("b"); b.textContent=btn.getAttribute("data-bulan")+": "+btn.getAttribute("data-nilai");
+      out.appendChild(b);
+      out.appendChild(document.createTextNode(" pengeluaran contoh."));
+    }
+    batang.forEach(function(btn){
+      btn.addEventListener("click",function(){ tampil(btn); });
+      btn.addEventListener("mouseenter",function(){ tampil(btn); });
+      btn.addEventListener("focus",function(){ tampil(btn); });
+    });
+  }
+  /* petunjuk geser di dalam panel mockup + tab fitur */
+  var layarEl=document.querySelector(".layar");
+  function cekGeserPanel(){
+    if(!layarEl) return;
+    var panel=layarEl.querySelector(".panel-hp.aktif");
+    var ada=!!panel && panel.scrollHeight>panel.clientHeight+4 &&
+      panel.scrollTop+panel.clientHeight<panel.scrollHeight-4;
+    layarEl.classList.toggle("ada-lanjutan",ada);
+  }
+  document.querySelectorAll(".panel-hp").forEach(function(panel){
+    panel.addEventListener("scroll",cekGeserPanel,{passive:true});
+  });
+  function cekGeserTab(){
+    var tab=document.querySelector(".tab-fitur"), hint=document.querySelector(".petunjuk-geser");
+    if(!tab||!hint) return;
+    hint.hidden = tab.scrollWidth<=tab.clientWidth+1;
+  }
+  function cekGeser(){ cekGeserPanel(); cekGeserTab(); }
+  window.addEventListener("resize",cekGeser);
+  document.addEventListener("click",function(){ setTimeout(cekGeser,60); });
+  setTimeout(cekGeser,60);
+  pasangGrafik("grafik-hp","nilai-grafik-hp");
+  pasangGrafik("grafik-besar","nilai-grafik-besar");
+
+  /* kontrol slider + angka tersinkron */
+  function pasangKontrol(id,berubah){
+    var geser=$(id), angka=$(id+"-angka"); if(!geser||!angka) return null;
+    function nilai(){
+      if(angka.value.trim()===""||angka.value.trim()==="-") return NaN;
+      var v=parseFloat(angka.value); if(isNaN(v)) return NaN;
+      return Math.max(parseFloat(angka.min),Math.min(parseFloat(angka.max),v));
+    }
+    geser.addEventListener("input",function(){ angka.value=geser.value; berubah(); });
+    angka.addEventListener("input",function(){
+      var v=nilai();
+      if(!isNaN(v)){
+        if(parseFloat(angka.value)!==v) angka.value=v;
+        geser.value=Math.max(parseFloat(geser.min),Math.min(parseFloat(geser.max),v));
+      }
+      berubah();
+    });
+    angka.addEventListener("change",function(){
+      var v=nilai(); if(isNaN(v)){ berubah(); return; }
+      angka.value=v; geser.value=v; berubah();
+    });
+    return nilai;
+  }
+
+  /* kalkulator jatah aman: rumus sama dengan aplikasi */
+  var kSaku=pasangKontrol("kalk-saku",hitungKalk),
+      kSisa=pasangKontrol("kalk-sisa",hitungKalk),
+      kTetap=pasangKontrol("kalk-tetap",hitungKalk),
+      kTab=pasangKontrol("kalk-tabungan",hitungKalk),
+      kHari=pasangKontrol("kalk-hari",hitungKalk);
+  var kalkTimer=null;
+  function hitungKalk(){
+    if(!kSaku) return;
+    var status=$("kalk-status"), bar=$("kalk-bar"), jelas=$("kalk-penjelasan");
+    var vals=[kSaku(),kSisa(),kTetap(),kTab(),kHari()];
+    if(vals.some(function(v){return isNaN(v)})){
+      status.className="pill-status ketat"; status.textContent="Belum lengkap";
+      jelas.textContent="Isi semua kolom dulu, kolom kosong belum dihitung.";
+      return;
+    }
+    var hari=Math.max(1,Math.min(62,Math.round(kHari())));
+    var masuk=kSaku()+kSisa()+kTetap();
+    var bisa=masuk-kTab();
+    var perHari=Math.floor(Math.max(0,bisa)/hari);
+    animAngka($("kalk-hasil"),perHari,120);
+    clearTimeout(kalkTimer);
+    kalkTimer=setTimeout(function(){ var lv=$("kalk-live"); if(lv) lv.textContent="Jatah aman per hari "+rp(perHari); },600);
+    if(bisa<=0){ status.className="pill-status minus"; status.textContent="Sisa habis"; bar.className="isi-jatah minus"; }
+    else { status.className="pill-status awet"; status.textContent="Rumus aplikasi"; bar.className="isi-jatah"; }
+    bar.style.transform="scaleX("+Math.max(0,Math.min(1,masuk>0?bisa/masuk:0))+")";
+    jelas.textContent = bisa<=0
+      ? "Pengeluaran tercatat melebihi uang masuk sebesar "+rp(-bisa)+". Jatah lantai nol, minus ikut terbawa mengurangi jatah berikutnya sampai tertutup."
+      : "Sisa "+rp(bisa)+" dibagi "+hari+" hari sampai uang saku berikutnya.";
+  }
+  if($("kalk-hasil")) $("kalk-hasil").dataset.nilai=62000;
+  hitungKalk();
+
+  /* simulator split bill */
+  var orang=4;
+  var sTotal=pasangKontrol("split-total",hitungSplit);
+  function hitungSplit(){
+    if(!sTotal) return;
+    if(isNaN(sTotal())){ $("split-catatan").textContent="Isi total patungan dulu."; return; }
+    var total=Math.max(0,sTotal());
+    var per=Math.round(total/orang);
+    animAngka($("split-hasil"),per,120);
+    $("split-orang").textContent=orang+" orang";
+    $("split-catatan").textContent=rp(total)+" dibagi "+orang+" orang, dibulatkan ke rupiah terdekat.";
+  }
+  if($("split-hasil")) $("split-hasil").dataset.nilai=45000;
+  var kurang=$("split-kurang"), tambah=$("split-tambah");
+  if(kurang) kurang.addEventListener("click",function(){ orang=Math.max(2,orang-1); hitungSplit(); });
+  if(tambah) tambah.addEventListener("click",function(){ orang=Math.min(20,orang+1); hitungSplit(); });
+  hitungSplit();
+})();
+</script>
+</body>
+</html>
