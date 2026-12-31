@@ -82,8 +82,8 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
 <p>Jika kamu memilih menghubungkan Google Drive di web, file backup berupa JSON polos tanpa enkripsi tambahan dari DailySaku disimpan di area tersembunyi khusus aplikasi (app data) pada akun Google Drive milikmu sendiri. Izin yang diminta hanya <em>drive.appdata</em>, yang membatasi DailySaku pada file backupnya sendiri di folder itu — bukan seluruh isi Drive, email, atau kontakmu. Karena isinya polos, siapa pun yang dapat masuk ke akun Google-mu dapat memulihkan dan membaca backup tersebut; perlindungannya mengikuti keamanan akun Google-mu. Kamu dapat memutus koneksi dan menghapus backup melalui pengaturan akun Google.</p>
 <h2>Layanan pihak ketiga</h2>
 <p>Font aplikasi tertanam lokal dan tidak dimuat dari Google Fonts. Jika kamu memilih backup Drive, script login Google dimuat untuk proses masuk. Permintaan ke layanan Google tersebut tunduk pada kebijakan privasi Google. Di luar itu, DailySaku tidak memasang pelacak iklan atau analitik pihak ketiga.</p>
-<h2>Aplikasi Android (APK build uji)</h2>
-<p>APK Android DailySaku saat ini adalah build uji (debug), bukan rilis produksi. Data di APK tersimpan lokal di HP-mu sama seperti di web. Login Google native belum tersedia di APK, sehingga backup Google Drive belum bisa dipakai di sana; untuk memindah data antara web dan APK, gunakan ekspor-impor JSON.</p>
+<h2>Aplikasi Android (APK resmi)</h2>
+<p>APK Android DailySaku adalah rilis resmi bertanda tangan (signed) di luar Play Store. Data di APK tersimpan lokal di HP-mu sama seperti di web. Login Google native tersedia di APK untuk backup Google Drive; ekspor-impor JSON juga bisa dipakai untuk memindah data antara web dan APK.</p>
 <h2>Kunci PIN dan pengingat (Android)</h2>
 <p>Kunci PIN bersifat opsional. PIN 4–6 angka yang kamu buat tidak disimpan apa adanya; yang disimpan lokal adalah hash PBKDF2-SHA256 dengan salt acak per PIN, dan PIN diminta setiap aplikasi dibuka. PIN adalah kunci layar aplikasi, bukan enkripsi: data keuangan lokalmu tidak terenkripsi oleh PIN, jadi tetap jaga keamanan HP-mu. Pengingat catat pukul 20.00 adalah notifikasi lokal yang dijadwalkan di perangkatmu bila kamu mengizinkannya; pengingat ini tidak mengirim data keuanganmu ke mana pun.</p>
 <h2>Ekspor dan impor</h2>
@@ -106,7 +106,7 @@ body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-ri
         <h3>Produk</h3>
         <ul>
           <li><a href="https://dailysaku.github.io/DailySaku/">Buka DailySaku</a></li>
-          <li><a href="https://github.com/DailySaku/DailySaku-app/releases">APK Android (build uji)</a></li>
+          <li><a href="https://github.com/DailySaku/DailySaku-app/releases">APK Android (rilis resmi)</a></li>
           <li><a href="index.html">Beranda</a></li>
           <li><a href="https://github.com/DailySaku/DailySaku">GitHub</a></li>
         </ul>
